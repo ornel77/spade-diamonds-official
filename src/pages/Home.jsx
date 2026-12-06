@@ -10,8 +10,8 @@ function Home() {
     <div className="pt-24 scroll-smooth lg:text-xl" id="home">
       {/* <Hero /> */}
       {/* <GodotGame /> */}
-      <Shows />
       <Spotify />
+      <Shows />
       <About />
       <Members />
     </div>
