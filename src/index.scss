@@ -45,6 +45,12 @@ img {
   display: inline-block;
 }
 
+@layer components {
+  .tape {
+    @apply inline-block font-['Anton'] leading-tight px-4 py-1.5 md:px-7 uppercase
+  }
+}
+
 /* -------------------------------------------------------------------------- */
 /*                               UTILITY CLASSES                              */
 /* -------------------------------------------------------------------------- */

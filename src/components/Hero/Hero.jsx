@@ -3,7 +3,7 @@ import "./Hero.scss";
 // import { Carousel } from 'flowbite-react';
 function Hero() {
   return (
-    <section className="relative flex min-h-[calc(100svh-5rem)] md:min-h-[800px] flex-col justify-end overflow-hidden bg-[#1b1a1a] mb-32">
+    <section className="relative flex min-h-[calc(100svh-7rem)] md:min-h-[700px] flex-col justify-end overflow-hidden bg-[#1b1a1a] mb-32">
       <video
         src="/live.mp4"
         autoPlay
@@ -14,16 +14,16 @@ function Hero() {
         className="absolute inset-0 h-full w-full object-cover"
       />
       {/* Voile + fondu vers le fond du site */}
-      <div className="absolute inset-0 bg-[#1b1a1a]/30" />
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent from-30% to-[#1b1a1a]" />
+      <div className="absolute inset-0 bg-[#1b1a1a]/45" />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent from-45% to-[#1b1a1a]" />
 
-      <div className="relative flex flex-col items-center md:flex-row md:justify-between gap-8 px-[6%] py-14">
+      {/* <div className="relative flex flex-col items-center md:flex-row md:justify-between gap-8 px-[6%] py-14">
         <h1 className="text-[clamp(44px,7vw,80px)] font-black uppercase leading-none text-white md:text-center">
           Live Lounge
         </h1>
 
         <a
-          href="https://www.youtube.com/watch?v=ID_DE_LA_VIDEO"
+          href="https://www.youtube.com/watch?v=EIzUX64MRQE"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex min-h-[52px] items-center gap-3 rounded-md bg-[#e83e8c] px-7 font-bold text-[#141313] transition hover:brightness-110"
@@ -38,6 +38,23 @@ function Hero() {
             <path d="M7 4l14 8-14 8z" />
           </svg>
           Voir la session complète
+        </a>
+      </div> */}
+
+      {/* Version H */}
+
+      <div className="absolute inset-x-6 bottom-10 flex flex-col items-start md:bottom-14 md:left-[6%] ">
+        <h1 className="flex flex-col items-start gap-1.5 text-5xl md:text-7xl ">
+          <span className="tape bg-[#f1eee8] text-[#1b1a1a] -rotate-3">live lounge</span>
+          <span className="tape bg-[#e83e8c] text-[#141313] rotate-2">session</span>
+        </h1>
+        <a
+          href="https://www.youtube.com/watch?v=EIzUX64MRQE"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="ml-2 mt-5 inline-block min-h-11 transition-transform hover:scale-105 md:ml-6"
+        >
+          <span className="tape -rotate-2 bg-[#1b1a1a] text-xl text-white md:text-2xl`">en entier sur youtube →</span>
         </a>
       </div>
     </section>
