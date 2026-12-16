@@ -8,10 +8,10 @@ import GodotGame from "../components/GodotGame";
 function Home() {
   return (
     <div className="pt-24 scroll-smooth lg:text-xl" id="home">
-      {/* <Hero /> */}
+      <Hero />
       {/* <GodotGame /> */}
-      <Shows />
       <Spotify />
+      <Shows />
       <About />
       <Members />
     </div>
