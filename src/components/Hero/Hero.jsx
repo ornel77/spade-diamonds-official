@@ -1,10 +1,12 @@
 import "./Hero.scss";
+import HeroVideo from "./HeroVideo";
 
 // import { Carousel } from 'flowbite-react';
 function Hero() {
   return (
     <section className="relative flex min-h-[calc(100svh-7rem)] md:min-h-[700px] flex-col justify-end overflow-hidden bg-[#1b1a1a] mb-32">
-      <video
+      <HeroVideo />
+      {/* <video
         src="/live.mp4"
         autoPlay
         muted
@@ -12,7 +14,7 @@ function Hero() {
         playsInline
         aria-hidden="true"
         className="absolute inset-0 h-full w-full object-cover"
-      />
+      /> */}
       {/* Voile + fondu vers le fond du site */}
       <div className="absolute inset-0 bg-[#1b1a1a]/45" />
       <div className="absolute inset-0 bg-gradient-to-b from-transparent from-45% to-[#1b1a1a]" />
