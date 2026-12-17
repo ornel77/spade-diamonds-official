@@ -45,8 +45,8 @@ function Hero() {
 
       <div className="absolute inset-x-6 bottom-10 flex flex-col items-start md:bottom-14 md:left-[6%] ">
         <h1 className="flex flex-col items-start gap-1.5 text-5xl md:text-7xl ">
-          <span className="tape bg-[#f1eee8] text-[#1b1a1a] -rotate-3">live lounge</span>
-          <span className="tape bg-[#e83e8c] text-[#141313] rotate-2">session</span>
+          <span className="tape bg-[#f1eee8] text-[#1b1a1a] ">live lounge</span>
+          <span className="tape bg-[#e83e8c] text-[#141313] ">session</span>
         </h1>
         <a
           href="https://www.youtube.com/watch?v=EIzUX64MRQE"
@@ -54,7 +54,7 @@ function Hero() {
           rel="noopener noreferrer"
           className="ml-2 mt-5 inline-block min-h-11 transition-transform hover:scale-105 md:ml-6"
         >
-          <span className="tape -rotate-2 bg-[#1b1a1a] text-xl text-white md:text-2xl`">en entier sur youtube →</span>
+          <span className="tape  bg-[#1b1a1a] text-xl text-white md:text-2xl`">en entier sur youtube →</span>
         </a>
       </div>
     </section>
